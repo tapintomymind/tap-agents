@@ -15,6 +15,20 @@
 
 ---
 
+> [!IMPORTANT]
+> **TapAgents is no longer maintained (December 2026).**
+>
+> I built TapAgents to give Claude Code a disciplined product team before that existed out of the box. Frontier labs have since caught up and moved past it: Claude Code now ships subagents, skills, hooks and a plugin system that cover what this framework set out to do, and they keep improving faster than a solo project can. So I'm closing this one out rather than letting it drift.
+>
+> **What this means for you**
+> - No new releases, fixes or support. Issues and pull requests are closed.
+> - The npm package is deprecated, not unpublished, so existing installs and lockfiles keep working.
+> - The repository is archived and read-only, but stays public. Everything remains MIT licensed, so fork it freely.
+>
+> **Where to go instead:** Claude Code's built-in [subagents](https://code.claude.com/docs/en/sub-agents) and [plugins](https://code.claude.com/docs/en/plugins-reference).
+>
+> Thanks to everyone who tried it. — Tap
+
 TapAgents is a small, opinionated set of agents that turn Claude Code into a working product team. Instead of one assistant trying to do everything, you get 14 curated agents with specific jobs — a VP of Product, a VP of Engineering, a Designer, an adversarial Critic, a Quality Engineer, plus operational roles. You stay in the CEO seat. They handle the work.
 
 It is **deliberately narrow.** Where other agent frameworks ship 100+ agents and 300+ tools, TapAgents ships 14 agents and 15 slash commands. Less surface area, more discipline, no swarm topology to understand.
@@ -173,7 +187,7 @@ Tagged releases (`v*.*.*`) trigger `.github/workflows/publish.yml`, which builds
 
 ## Status
 
-Active development. v0.8.x series. Used in production at [hq.tapintomymind.com](https://hq.tapintomymind.com) to ship internal projects. The <project> (separate repo) is the first Tier 2 consumer — it scaffolds new TapAgents projects from this framework as a dependency.
+No longer maintained. The last release is v0.38.1 (July 2026). See the notice at the top of this page.
 
 ## License
 
